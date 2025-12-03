@@ -1,0 +1,4 @@
+{
+  "name": "CoursePulse Feedback System",
+  "description": "A centralized course feedback application allowing students to rate courses, instructors to view analytics, and admins to manage enrollments. Designed with a simulated relational database structure for easy local deployment."
+}
